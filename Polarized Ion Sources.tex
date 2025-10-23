@@ -1,0 +1,397 @@
+%!TEX program = xelatex
+\documentclass[cn,hazy,blue,10pt,screen，device=normal]{elegantnote}
+\setCJKmainfont[ItalicFont=Noto Sans CJK SC Bold, BoldFont=Noto Serif CJK SC Black]{Noto Serif CJK SC}
+\usepackage{physics}
+\usepackage{amssymb}
+
+
+\title{极化离子源笔记}
+
+\author{刘世珺}
+\institute{IMP}
+
+\version{1.00}
+\date{\today}
+
+\usepackage{array}
+
+\begin{document}
+
+\maketitle
+\newpage
+\tableofcontents
+
+\newpage
+
+\section{Background}
+\subsection{自旋的发现}
+
+\paragraph{Stern–Gerlach 实验}
+Stern–Gerlach 实验最早在1921年由Gerlach构想，之后的1922年，Stern与Gerlach在法兰克福合作完成。
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=0.6\textwidth]{Stern–Gerlach experiment.png}
+\caption{Stern–Gerlach 实验装置图}
+\label{Stern–Gerlach experiment}
+\end{figure}
+
+图\ref{Stern–Gerlach experiment}是Stern–Gerlach 实验装置图。最右边炉子用来加热银原子，
+
+
+
+
+\paragraph{超精细结构}
+
+
+\subsection{极化离子源的发展历史}
+
+
+
+
+\newpage
+\section{极化方式}
+\subsection{Atom Beam Source(ABS)}
+极化质子的制备依赖于极化原子。极化原子的制备靠的是原子核的自旋在磁场中有不同的取向，类似于Stern-Gerlach实验，通过磁场的非均匀性使得不同自旋取向的原子束发生偏转，从而可以选出自旋都在相同方向的原子。将氢原子电离后，质子的极化保持不变就得到了极化的质子。G. CLAUSNITZER, R. FLEISCHMA~ 与 H. SCHOPI'ER于1965年\cite{clausnitzer_erzeugung_1956}通过原子束方法(atomic-beam method)\cite{}
+
+
+\subsubsection{解离}
+
+\paragraph{不完全冷却}
+不完全冷却(Noncomplete cooling)是指解离器中的氢原子在射频脉冲放电期间，较热的氢原子由于速度分布无法被六级铁聚焦，而射频放电终止后，氢原子由于冷却而被六级铁再次聚焦的现象。使用飞行时间质谱仪(time-of-flight mass spectrometer ,TOF MS),可以测量氢原子的密度，飞行时间质谱仪的输出信号强度与氢原子束流密度成正比。将飞行时间质谱仪的安装在六级磁铁之后可以测量不完全冷却现象。
+\begin{figure}[!ht]
+    \centering
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Noncomplete cooling different gas flux .png}
+        \caption{不同气体流量下的不完全冷却现象}
+        \label{Noncomplete cooling different gas flux}
+    \end{minipage}
+    \hfill
+    \begin{minipage}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Noncomplete cooling different RF .png}
+        \caption{不同射频功率下的不完全冷却现象}
+        \label{Noncomplete cooling different RF}
+    \end{minipage}
+\end{figure}
+图\ref{Noncomplete cooling different gas flux}和图\ref{Noncomplete cooling different RF}\cite{belov_production_2008}使用飞行时间质谱仪测量了不同气体流量和不同射频功率下通过六级磁铁的氢原子束密度。在图\ref{Noncomplete cooling different gas flux}中展示了气体流量为$10^{17} \text{mol/pulse}$、$3 \times 10^{17} \text{mol/pulse}$和$10^{18} \text{mol/pulse}$
+
+
+\subsubsection{RF Spin Transitions}
+经过六级磁铁分离的原子仅仅是电子的极化，要实现极化离子，还需要将原子核进一步极化。原子核的极化通过一种叫做the adiabatic-fast passage method的方法来实现。通过控制超精细结构的跃迁，从而实现原子核的极化。
+\paragraph{哈密顿量的矩阵表示形式}
+用来描述氢原子超精细结构的哈密顿量为:
+\begin{equation}
+    H_0 = A \sigma^\text{e} \cdot  \sigma^\text{p} - (\mu_\text{e} \sigma^\text{e}_z + \mu_\text{p} \sigma^\text{p}_z) B 
+    \label{hyperfine structure Hamiltonian}
+\end{equation}
+其中，$A$是超精细结构的耦合强度，$B$是磁场强度，$\mu_\text{e}$和$\mu_\text{p}$是电子和质子的自旋磁矩，$\sigma^\text{e}$和$\sigma^\text{p}$是电子和质子的自旋矩阵，可以表示为：
+\begin{equation}
+    \sigma^\text{e} = (\sigma^\text{e}_x, \sigma^\text{e}_y, \sigma^\text{e}_z), \quad
+    \sigma^\text{p} = (\sigma^\text{p}_x, \sigma^\text{p}_y, \sigma^\text{p}_z)
+    \label{spin matrices}
+\end{equation}
+$\sigma_x,\sigma_y$和$\sigma_z$是泡利矩阵：
+\begin{equation}
+    \sigma_x = \begin{pmatrix}
+        0 & 1 \\
+        1 & 0
+    \end{pmatrix}, \quad
+    \sigma_y = \begin{pmatrix}
+        0 & -i \\
+        i & 0
+    \end{pmatrix}, \quad
+    \sigma_z = \begin{pmatrix}
+        1 & 0 \\
+        0 & -1
+    \end{pmatrix}
+    \label{Pauli matrices}
+\end{equation}
+因此，哈密顿量$H_0$可以写成：
+\begin{equation}
+    H_0 = A (\sigma^\text{e}_x \otimes \sigma^\text{p}_x + \sigma^\text{e}_y \otimes \sigma^\text{p}_y+ \sigma^\text{e}_z \otimes \sigma^\text{p}_z) -(\mu_\text{e}  \sigma^\text{e}_z \otimes \mathbb{I}^\text{p}  + \mu_\text{p}\mathbb{I}^\text{e} \otimes \sigma^\text{p}_z) B 
+    \label{hyperfine structure Hamiltonian 2}
+\end{equation}
+其中，$\otimes$是直积，$\mathbb{I}$是单位矩阵。直积的运算满足以下法则：
+\begin{equation}
+    A_{mairix} \otimes B_{mairix} = \begin{pmatrix}
+        a_{11}B_{mairix} &\cdots&  a_{1n}B_{mairix} \\
+        \vdots &\ddots &  \vdots  \\
+        a_{n1}B_{mairix} &\cdots&  a_{nn}B_{mairix}
+    \end{pmatrix}
+    \label{direct product}
+\end{equation}
+$A_{mairix} $和$B_{mairix} $分别代表两个矩阵，$a_{ij}$是$A_{mairix} $的第$i$行第$j$列的元素。利用直积的运算法则\ref{direct product}与泡利矩阵\ref{Pauli matrices}，将哈密顿量写成矩阵的形式 ：
+\begin{eqnarray}
+    \sigma^\text{e}_x \otimes \sigma^\text{p}_x &=& \begin{pmatrix}
+        0 & 1 \\
+        1 & 0 \\
+    \end{pmatrix} \otimes \begin{pmatrix}
+        0 & 1 \\
+        1 & 0 \\
+    \end{pmatrix} = \begin{pmatrix}
+        0 & 0 & 0 & 1 \\
+        0 & 0 & 1 & 0 \\
+        0 & 1 & 0 & 0 \\
+        1 & 0 & 0 & 0 \\
+    \end{pmatrix} \label{x x} \\
+    \sigma^\text{e}_y \otimes \sigma^\text{p}_y &=& \begin{pmatrix}
+        0 & -i \\
+        i & 0 \\
+    \end{pmatrix} \otimes \begin{pmatrix}
+        0 & -i \\
+        i & 0 \\
+    \end{pmatrix} = \begin{pmatrix}
+        0 & 0  & 0 & -1 \\
+        0 & 0  & 1 & 0  \\
+        0 & -1 & 0 & 0  \\
+        1 & 0  & 0 & 0  \\
+    \end{pmatrix} \label{y y} \\
+    \sigma^\text{e}_z \otimes \sigma^\text{p}_z &=& \begin{pmatrix}
+        1 & 0 \\
+        0 & -1 \\
+    \end{pmatrix} \otimes \begin{pmatrix}
+        1 & 0 \\
+        0 & -1 \\
+    \end{pmatrix} = \begin{pmatrix}
+        1 & 0  & 0  & 0  \\
+        0 & -1 & 0  & 0  \\
+        0 & 0  & -1 & 0  \\
+        0 & 0  & 0  & 1  \\
+    \end{pmatrix} \label{z z} \\
+    \mu_\text{e}  \sigma^\text{e}_z \otimes \mathbb{I}^\text{p}  &=& \mu_\text{e} \begin{pmatrix}
+        1 & 0 \\
+        0 & -1 \\
+    \end{pmatrix} \otimes \begin{pmatrix}
+        1 & 0 \\
+        0 & 1 \\
+    \end{pmatrix} = \mu_\text{e} \begin{pmatrix}
+        1 & 0 & 0 & 0 \\
+        0 & 1 & 0 & 0 \\
+        0 & 0 & -1 & 0 \\
+        0 & 0 & 0 & -1 \\
+    \end{pmatrix} \label{z I} \\
+    \mu_\text{p}\mathbb{I}^\text{e} \otimes \sigma^\text{p}_z &=& \mu_\text{p} \begin{pmatrix}
+        1 & 0 \\
+        0 & 1 \\
+    \end{pmatrix} \otimes \begin{pmatrix}
+        1 & 0 \\
+        0 & -1 \\
+    \end{pmatrix} = \mu_\text{p} \begin{pmatrix}
+        1 & 0 & 0 & 0 \\
+        0 & -1 & 0 & 0 \\
+        0 & 0 & 1 & 0 \\
+        0 & 0 & 0 & -1 \\
+    \end{pmatrix} \label{I z}
+\end{eqnarray}
+将以上结果代入哈密顿量\ref{hyperfine structure Hamiltonian 2}，得到：
+\begin{equation}
+    H_0 = A \begin{pmatrix}
+        1 & 0 & 0 & 0 \\
+        0 & -1 & 2 & 0 \\
+        0 & 2 & -1 & 0 \\
+        0 & 0 & 0 & 1 \\
+    \end{pmatrix}  - B \begin{pmatrix}
+        \mu_\text{e}+\mu_\text{p} & 0 & 0 & 0 \\
+        0 &  \mu_\text{e}-\mu_\text{p}& 0 & 0 \\
+        0 & 0 &  -\mu_\text{e}+\mu_\text{p} & 0 \\
+        0 & 0 & 0 &  -\mu_\text{e}-\mu_\text{p} \\
+    \end{pmatrix}
+\end{equation}
+因此，$H_0$的矩阵形式为：
+\begin{equation}
+    H_0 = \begin{pmatrix}
+        A - (\mu_\text{e}+\mu_\text{p})B & 0 & 0 & 0 \\
+        0 & -A - (\mu_\text{e}-\mu_\text{p})B & 2A & 0 \\
+        0 & 2A & -A - (-\mu_\text{e}+\mu_\text{p})B & 0 \\
+        0 & 0 & 0 & A - (-\mu_\text{e}-\mu_\text{p})B \\
+    \end{pmatrix}
+    \label{H_0 matrix}
+\end{equation}
+\paragraph{哈密顿量的本征值}
+可以直接看出$H_0$\ref{H_0 matrix}的两个本征值：
+\begin{eqnarray}
+    E_1 &=& A - (\mu_\text{e}+\mu_\text{p})B \\
+    E_3 &=& A + (\mu_\text{e}+\mu_\text{p})B
+\end{eqnarray}
+计算余下的两个本征值：
+\begin{equation}
+    \begin{vmatrix}
+    -A - (\mu_\text{e}-\mu_\text{p})B-\lambda & 2A  \\
+    2A & -A - (-\mu_\text{e}+\mu_\text{p})B -\lambda  \\  
+    \end{vmatrix} = 0
+\end{equation}
+解行列式方程，得到特征方程：
+\begin{equation}
+    \left[-A - (\mu_\text{e}-\mu_\text{p})B - \lambda\right]\left[-A - (-\mu_\text{e}+\mu_\text{p})B - \lambda\right] - (2A)^2 = 0
+\end{equation}
+化简后得到：
+\begin{equation}
+    \left[-A - (\mu_\text{e}-\mu_\text{p})B - \lambda\right]\left[-A + (\mu_\text{e}-\mu_\text{p})B - \lambda\right] - 4A^2 = 0
+\end{equation}
+\begin{equation}
+    \left[-A - \lambda\right]^2 - \left[(\mu_\text{e}-\mu_\text{p})B\right]^2 - 4A^2 = 0
+\end{equation}
+\begin{equation}
+    \left[-A - \lambda\right]^2 = \left[(\mu_\text{e}-\mu_\text{p})B\right]^2 + 4A^2
+\end{equation}
+\begin{equation}
+    -A - \lambda = \pm \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}
+\end{equation}
+\begin{equation}
+    \lambda = -A \mp \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}
+\end{equation}
+因此，余下两个本征值为：
+\begin{equation}
+    E_{2,4} = -A \pm \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}
+\end{equation}
+因此，$H_0$的本征值为：
+\begin{eqnarray}
+    E_1 &=& A - (\mu_\text{e}+\mu_\text{p})B \\
+    E_2 &=& -A + \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2} \\
+    E_3 &=& A + (\mu_\text{e}+\mu_\text{p})B \\
+    E_4 &=& -A - \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}
+\end{eqnarray}
+引入记号$u = B/B_c$,$B_c=2A/\mu'$,$\mu = -(\mu_\text{e}+\mu_\text{p})$,$\mu' = -(\mu_\text{e}-\mu_\text{p})$，那么可以将能量本征值写成：
+\begin{eqnarray}
+    E_1 &=& A+\mu B \label{energy eigenvalue 1} \\
+    E_2 &=& -A +2A \sqrt{1+u^2} \label{energy eigenvalue 2} \\
+    E_3 &=& A - \mu B \label{energy eigenvalue 3} \\
+    E_4 &=&  -A -2A \sqrt{1+u^2} \label{energy eigenvalue 4}
+\end{eqnarray}
+\paragraph{哈密顿量的本征态}
+接下来来计算不同本征能量对应的本征态。首先$E_1$\ref{energy eigenvalue 1}对应的本征态显然是$\left(1,0,0,0\right)^T$,$E_3$\ref{energy eigenvalue 3}对应的本征态显然是$\left(0,0,0,1\right)^T$,这两个本征态可以分别写成电子与质子自旋本征态的直积形式：
+\begin{eqnarray}
+    \ket{1} =\ket{\frac{1}{2},\frac{1}{2}}= \left(1,0,0,0\right)^T = \ket{\frac{1}{2}}^{\text{e}} \otimes \ket{\frac{1}{2}}^{\text{p}} = (1,0)^{\text{e}} \otimes (1,0)^{\text{p}}  \label{ket 1} \\
+    \ket{3} =\ket{-\frac{1}{2},-\frac{1}{2}}= \left(0,0,0,1\right)^T = \ket{-\frac{1}{2}}^{\text{e}} \otimes \ket{-\frac{1}{2}}^{\text{p}} = (0,1)^{\text{e}} \otimes (0,1)^{\text{p}} \label{ket 3}
+\end{eqnarray}
+接着来计算$E_2$\ref{energy eigenvalue 2}和$E_4$\ref{energy eigenvalue 4}对应的本征态。我们回到哈密顿量$H_0$的矩阵形式\ref{H_0 matrix}，将与$E_2$\ref{energy eigenvalue 2}和$E_4$\ref{energy eigenvalue 4}有关的矩阵部分提取出来，并写成本征方程的形式：
+\begin{equation}
+    \begin{pmatrix}
+        -A - (\mu_\text{e}-\mu_\text{p})B & 2A  \\
+        2A & -A - (-\mu_\text{e}+\mu_\text{p})B   \\
+    \end{pmatrix} \begin{pmatrix}
+        y \\
+        z \\
+    \end{pmatrix} = \lambda \begin{pmatrix}
+        y \\
+        z \\    
+    \end{pmatrix}
+\end{equation}
+$\lambda$是对应的本征值，$y,z$是本征向量的数值，将上式子展开：
+\begin{eqnarray}
+    [-A - (\mu_\text{e}-\mu_\text{p})B] y + 2A z &=& \lambda y \label{eq:2A y} \\
+    2A y + [-A - (-\mu_\text{e}+\mu_\text{p})B] z &=& \lambda z \label{eq:2A z}
+\end{eqnarray}
+首先将$E_2$\ref{energy eigenvalue 2}代入带入\ref{eq:2A y}中：
+\begin{equation}
+    [-A - (\mu_\text{e}-\mu_\text{p})B] y + 2A z = -A + \sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2} y
+\end{equation}
+化简后得到：
+\begin{equation}
+    [\sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}+(\mu_\text{e}-\mu_\text{p})B] y = 2A z
+\end{equation}
+因此可以取：
+\begin{equation}
+    \left\{\begin{matrix}
+        y=2A
+ z =\sqrt{(\mu_\text{e}-\mu_\text{p})^2 B^2 + 4A^2}+(\mu_\text{e}-\mu_\text{p})B
+\end{matrix}\right.
+\end{equation}
+使用$u = B/B_c$,$B_c=2A/\mu'$,$\mu = -(\mu_\text{e}+\mu_\text{p})$,$\mu' = -(\mu_\text{e}-\mu_\text{p})$化简公式，可以得到：
+\begin{equation}
+    \left\{\begin{matrix}
+        y=2A
+ z =2A \sqrt{1+u^2}- u
+\end{matrix}\right.
+\end{equation}
+因此，$E_2$对应的本征态为： 
+\begin{equation}
+    \ket{2} = (0,2A,2A \sqrt{1+u^2}- u,0)^T 
+\end{equation}
+经过归一化处理后，得到：
+\begin{equation}
+    \ket{2} = \frac{1}{\sqrt{2}}(0,\sqrt{1+\frac{u}{\sqrt{1+u^2}}},\sqrt{1-\frac{u}{\sqrt{1+u^2}}},0)^T = c(u)\ket{\frac{1}{2},-\frac{1}{2}}+s(u)\ket{-\frac{1}{2},\frac{1}{2}}
+    \label{ket 2} 
+\end{equation}
+其中：
+\begin{equation}
+    c(u) = \frac{1}{\sqrt{2}}\sqrt{1+\frac{u}{\sqrt{1+u^2}}}, \quad s(u) = \frac{1}{\sqrt{2}}\sqrt{1-\frac{u}{\sqrt{1+u^2}}}
+\end{equation}  
+类似的地，$E_4$\ref{energy eigenvalue 4}对应的本征态为：
+\begin{equation}
+    \ket{4} = \frac{1}{\sqrt{2}}(0,-\sqrt{1-\frac{u}{\sqrt{1+u^2}}},\sqrt{1+\frac{u}{\sqrt{1+u^2}}},0)^T = -s(u)\ket{\frac{1}{2},-\frac{1}{2}}+c(u)\ket{-\frac{1}{2},\frac{1}{2}}
+    \label{ket 4} 
+\end{equation}
+因此，$H_0$的本征态为：
+\begin{eqnarray}
+    &\ket{1}= \ket{\frac{1}{2},\frac{1}{2}} = (1,0,0,0)^T \label{ket 1} \\
+    &\ket{2}= c(u)\ket{\frac{1}{2},-\frac{1}{2}}+s(u)\ket{-\frac{1}{2},\frac{1}{2}} = \frac{1}{\sqrt{2}}(0,\sqrt{1+\frac{u}{\sqrt{1+u^2}}},\sqrt{1-\frac{u}{\sqrt{1+u^2}}},0)^T \label{ket 2} \\
+    &\ket{3}= \ket{-\frac{1}{2},-\frac{1}{2}} = (0,0,0,1)^T \label{ket 3} \\
+    &\ket{4}= -s(u)\ket{\frac{1}{2},-\frac{1}{2}}+c(u)\ket{-\frac{1}{2},\frac{1}{2}} = \frac{1}{\sqrt{2}}(0,-\sqrt{1-\frac{u}{\sqrt{1+u^2}}},\sqrt{1+\frac{u}{\sqrt{1+u^2}}},0)^T \label{ket 4}
+\end{eqnarray}
+\paragraph{引入微扰后态密度随时间变化的方程}
+
+
+
+
+
+
+
+
+对于$\ket{2}$和$\ket{4}$之间的能级转化，可以用以下公式来描述：
+\begin{eqnarray}
+\dot{c}_2 = -2i\Omega \, c_2 \cos \omega t + 2i\Omega' \, c_4 \cos \omega t \, e^{i\omega_{24} t}   \\
+\dot{c}_4 = 2i\Omega' \, c_2 \cos \omega t \, e^{-i\omega_{24} t} + 2i\Omega \, c_4 \cos \omega t 
+\end{eqnarray}
+其中 $\Omega = \mu'(c^2 - s^2)B_z^0/2h, \, \Omega' = \mu'csB_z^0/h$ ， $\omega_{24} = \omega_2 - \omega_4$。拉比频率 $\Omega$ 和 $\Omega'$ 是本征态 $\ket{2}$与$\ket{4}$ 之间射频耦合强度的量度。我们用$\abs{c_i(t)}^2$来表示不同能级在$t$时刻的占比。编写mathematics代码可以定性看出这个趋势：
+\begin{lstlisting}
+import numpy as np
+import matplotlib.pyplot as plt
+
+\end{lstlisting}
+
+运行结果如下
+
+
+
+
+
+
+\subsection{Plasma Ionizer}
+20世纪80年代，俄罗斯科学院核研究所（Institute for Nuclear Research of Russian Academy of Sciences (INR RAS).）提出利用等离子体中的电荷交换碰撞产生极化离子的方案，并且基于这种方案建设了可以产生极化质子、负氢离子和负氘离子源（其中，极化质子和负氢离子源由俄罗斯科学院核研究所研制、lUCF与俄罗斯科学院核研究所合作研发了负氢离子源与负氘离子源）。
+其原理是使用近谐振电荷交换碰撞(Nearly Resonant Charge-Exchange Collisions in Plasma):
+\begin{equation}
+    \text{H}^0 \uparrow +\text{D} \rightarrow \text{H}^+ \uparrow +\text{D}^0
+    \label{eq:charge-exchange}
+\end{equation}
+
+
+\subsection{Optical Pumping}
+
+
+
+
+\subsection{极化测量}
+
+
+\subsubsection{spin filter}
+
+
+
+
+\newpage
+\section{目前的极化离子源}
+
+
+\newpage
+\section{总结与展望}
+
+
+
+\newpage
+\nocite{*}
+\printbibliography[heading=bibintoc, title=\ebibname]
+
+\end{document}

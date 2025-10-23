@@ -1,0 +1,1362 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nty/global//global/global}
+    \entry{beijers_adiabatic_2005}{article}{}
+      \name{author}{1}{}{%
+        {{hash=a5277523d32e8629e35fc34ebefa85c3}{%
+           family={Beijers},
+           familyi={B\bibinitperiod},
+           given={J.P.M.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{fullhash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{bibnamehash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{authorbibnamehash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{authornamehash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{authorfullhash}{a5277523d32e8629e35fc34ebefa85c3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A detailed study of weak- and strong-ﬁeld radio-frequency (RF) transitions used in polarized-proton sources to transfer electronic to nuclear polarization is presented. Generalized Landau–Zener theory is used to derive analytical expressions for the various transition efﬁciencies, which are compared to numerical solutions of the corresponding optical Bloch equations.}
+      \field{issn}{01689002}
+      \field{journaltitle}{Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment}
+      \field{month}{1}
+      \field{number}{3}
+      \field{title}{Adiabatic spin transitions in polarized-proton sources}
+      \field{urlday}{20}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{536}
+      \field{year}{2005}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{282\bibrangedash 288}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1016/j.nima.2004.08.099
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/VHH2SEQ3/Beijers - 2005 - Adiabatic spin transitions in polarized-proton sources.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0168900204019771
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/S0168900204019771
+      \endverb
+    \endentry
+    \entry{belchenko_ion_1990}{article}{}
+      \name{author}{8}{}{%
+        {{hash=b302f166998b68cfc18ebb63b6fc3519}{%
+           family={Belchenko},
+           familyi={B\bibinitperiod},
+           given={Yu.\bibnamedelimi I.},
+           giveni={Y\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=ce7973b1817bb033ba7cbb3a384b590e}{%
+           family={Davydenko},
+           familyi={D\bibinitperiod},
+           given={V.\bibnamedelimi I.},
+           giveni={V\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=2f61378ff41db5efdd82017b65854199}{%
+           family={Derevyankin},
+           familyi={D\bibinitperiod},
+           given={G.\bibnamedelimi E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=b3f1c6a2219c714c24032c9d9884a04e}{%
+           family={Dimov},
+           familyi={D\bibinitperiod},
+           given={G.\bibnamedelimi I.},
+           giveni={G\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=e3acac34cf902a888cb7ff7f7b897448}{%
+           family={Dudnikov},
+           familyi={D\bibinitperiod},
+           given={V.\bibnamedelimi G.},
+           giveni={V\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=e2a56dbb6a22580424faec3c11a74524}{%
+           family={Morosov},
+           familyi={M\bibinitperiod},
+           given={I.\bibnamedelimi I.},
+           giveni={I\bibinitperiod\bibinitdelim I\bibinitperiod}}}%
+        {{hash=b005c6831b48138a97bc1ddcf5ba0f52}{%
+           family={Roslyakov},
+           familyi={R\bibinitperiod},
+           given={G.\bibnamedelimi V.},
+           giveni={G\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=c70ad25d6772e5cbdd1929a3e121cf15}{%
+           family={Schabalin},
+           familyi={S\bibinitperiod},
+           given={A.\bibnamedelimi L.},
+           giveni={A\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
+      \strng{fullhash}{de8c58891ab9ea986d21cdf2de7ab475}
+      \strng{bibnamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
+      \strng{authorbibnamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
+      \strng{authornamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
+      \strng{authorfullhash}{de8c58891ab9ea986d21cdf2de7ab475}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A review of investigations in the physics and technology of ion sources, developed in the Institute of Nuclear Physics in Novosibirsk is presented. Distinctive features of physical processes and technical characteristics of plasma sources of gaseous ions, negative ion surface-plasma sources, electrohydrodynamic (liquid metal) ion sources are considered. In original design plasma sources, ion beams with a current of up to 90 A and energies 1–30 keV are formed by four-electrode multislit extraction systems from highly ionized, high brightness plasma flux, generated by an high-current arc discharge with a cold cathode in a small cross-section diaphragmed channel, and directed with a magnetic field of a special configuration. Plasma jet expansion for a very low ion temperature (0.1 eV) production is used. In surface plasma sources, the fluxes of negative ions are produced when electrons are captured from the electrode surface at the electron affinity level of sputtered and reflected particles. A discharge of a special type in a gas-cesium mixture with in a thin plasma layer between the negative ion emitter and emission holes is used. A number of versions of SPS with different types of discharges are considered: SPS which operate in pulse mode with H− beam current up to 11 A, with current 0.1 A, and high brightness for accelerators, for continuous mode operation. Specific features of physical processes in electrohydrodynamic (EHD) ion emitters are studied and the technology of production of different ions is worked out. The production of ion beams with high brightness from the dielectric melt in the EHD-emission regime is developed. The dynamics of spontaneous oscillation excitation with a quasidiscrete spectrum in the frequency range of up to 108 Hz, transient processes occurring at the emission disturbances, emission stability at low current, a physical model for calculating the emission surface dimensions, and the evolution of the ion momentum distribution function for the ion motion are studied. The utilization of the designed EHD sources in the ion microscope, in submicromachining and in high voltage accelerators are discussed.}
+      \field{issn}{0034-6748, 1089-7623}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{Ion sources at the {Novosibirsk} {Institute} of {Nuclear} {Physics} (invited)}
+      \field{urlday}{24}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{61}
+      \field{year}{1990}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{378\bibrangedash 384}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1063/1.1141299
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/4Y3QQCLD/Belchenko 等 - 1990 - Ion sources at the Novosibirsk Institute of Nuclear Physics (invited).pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/rsi/article/61/1/378/1071514/Ion-sources-at-the-Novosibirsk-Institute-of
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/rsi/article/61/1/378/1071514/Ion-sources-at-the-Novosibirsk-Institute-of
+      \endverb
+    \endentry
+    \entry{belov_polarized_nodate}{article}{}
+      \name{author}{1}{}{%
+        {{hash=bb8d5df7235402537399c10f2a0129be}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A\bibnamedelima S},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{fullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{bibnamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorbibnamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authornamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorfullhash}{bb8d5df7235402537399c10f2a0129be}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{POLARIZED} {ION} {SOURCES} {FOR} {HIGH}-{ENERGY} {ACCELERATORS}}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/N3EXF922/Belov - POLARIZED ION SOURCES FOR HIGH-ENERGY ACCELERATORS.pdf:application/pdf
+      \endverb
+      \keyw{⛔ No DOI found}
+    \endentry
+    \entry{belov_present_2009}{inproceedings}{}
+      \name{author}{8}{}{%
+        {{hash=beeb9c8b9936787a69666e20af374979}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=86be4ebff9b6e068cd2a57dacf1f1baa}{%
+           family={Zelenski},
+           familyi={Z\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=b0c759663925377d929fd0620011cc24}{%
+           family={Crabb},
+           familyi={C\bibinitperiod},
+           given={Donald\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=32906ac1a087671c9c46318889722de9}{%
+           family={Prok},
+           familyi={P\bibinitperiod},
+           given={Yelena},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=7fe0b48c295404024d987d4e063fee35}{%
+           family={Poelker},
+           familyi={P\bibinitperiod},
+           given={Matt},
+           giveni={M\bibinitperiod}}}%
+        {{hash=2238dbe9af7c365509a8c570709d824d}{%
+           family={Liuti},
+           familyi={L\bibinitperiod},
+           given={Simonetta},
+           giveni={S\bibinitperiod}}}%
+        {{hash=3ed26cf93f6bc3df5813b752ff99c553}{%
+           family={Day},
+           familyi={D\bibinitperiod},
+           given={Donal\bibnamedelima B.},
+           giveni={D\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=b6f7279aec04b41df47587322358c2a7}{%
+           family={Zheng},
+           familyi={Z\bibinitperiod},
+           given={Xiaochao},
+           giveni={X\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{location}{1}{%
+        {Charlottesville (Virginia)}%
+      }
+      \list{publisher}{1}{%
+        {AIP}%
+      }
+      \strng{namehash}{c0c455034e46316c2894708cbe0c64ee}
+      \strng{fullhash}{7e215fed1b802841cc0c29a20cca0126}
+      \strng{bibnamehash}{c0c455034e46316c2894708cbe0c64ee}
+      \strng{authorbibnamehash}{c0c455034e46316c2894708cbe0c64ee}
+      \strng{authornamehash}{c0c455034e46316c2894708cbe0c64ee}
+      \strng{authorfullhash}{7e215fed1b802841cc0c29a20cca0126}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Recent progress in polarized ion sources development is reviewed. New techniques for production of polarized H ion (proton), D (D*) and He** ion beams are discussed. Feasibility studies of these techniques are in progress at BNL and other laboratories. Polarized deuteron beams will be reqinred for the polarization program at the Dubna Nuclotron and at the deuteron Electric Dipole Moment experiment at BNL. Experiments with polarized He** ion beams are a part of the experimental program at the future Electron Ion Collider.}
+      \field{booktitle}{{AIP} {Conference} {Proceedings}}
+      \field{title}{Present {Status} {And} {Future} {Prospects} {Of} {Polarized} {Ion} {Sources}}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{year}{2009}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{108\bibrangedash 117}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1063/1.3215599
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/HASU975J/Belov 等 - 2009 - Present Status And Future Prospects Of Polarized Ion Sources.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/aip/acp/article/1149/1/108-117/810579
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/aip/acp/article/1149/1/108-117/810579
+      \endverb
+    \endentry
+    \entry{belov_polarized_2013}{article}{}
+      \name{author}{1}{}{%
+        {{hash=bb8d5df7235402537399c10f2a0129be}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{fullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{bibnamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorbibnamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authornamehash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorfullhash}{bb8d5df7235402537399c10f2a0129be}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Modern polarized ion sources generate polarized ion beams with high intensity and polarization. Mainly, atomic beam type and optically pumped polarized ion sources are used to provide polarized ion beams to accelerators. Principles of both methods are outlined in the paper. Characteristics as well as possible improvements of polarized ion sources are considered.}
+      \field{issn}{1063-7796, 1531-8559}
+      \field{journaltitle}{Physics of Particles and Nuclei}
+      \field{month}{11}
+      \field{number}{6}
+      \field{shorttitle}{Polarized ion sources}
+      \field{title}{Polarized ion sources: {Status} and perspectives}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{44}
+      \field{year}{2013}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{873\bibrangedash 877}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1134/S1063779613060038
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/C2JAI8BC/Belov - 2013 - Polarized ion sources Status and perspectives.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1134/S1063779613060038
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1134/S1063779613060038
+      \endverb
+    \endentry
+    \entry{belov_production_2008}{inproceedings}{}
+      \name{author}{4}{}{%
+        {{hash=bb8d5df7235402537399c10f2a0129be}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A.\bibnamedelimi S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=73c6a981f65d5632e130967b1a1d2556}{%
+           family={Kponou},
+           familyi={K\bibinitperiod},
+           given={Ahovi},
+           giveni={A\bibinitperiod}}}%
+        {{hash=9d4119a383cfedf286c16a47b7f37b53}{%
+           family={Makdisi},
+           familyi={M\bibinitperiod},
+           given={Yousef},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=095b793ea4c74aee0dacd04017bfc4df}{%
+           family={Zelenski},
+           familyi={Z\bibinitperiod},
+           given={Anatoli},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {AIP}%
+      }
+      \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{fullhash}{1fc0e2a6023804e6396e81d593b9938f}
+      \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorfullhash}{1fc0e2a6023804e6396e81d593b9938f}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Review of results of development of polarized ion sources with nearly resonant charge-exchange plasma ionizer is presented. Pulsed beams of polarized protons with peak intensity up to 11 mA and polarization of 80\% and polarized negative hydrogen ions with peak current of 4 mA and polarization of 91\% have been obtained. Polarized deuterons, negative deuterium ions and {\textasciicircum}He** ions can be produced by this method as well. A study of a pulsed polarized atomic hydrogen beam has been performed. It was found that intensity of the pulsed atomic hydrogen beam is limited by a beam-skimmer interference and by noncomplete cooling of hydrogen atoms.}
+      \field{booktitle}{{AIP} {Conference} {Proceedings}}
+      \field{note}{ISSN: 0094243X}
+      \field{title}{Production of {Polarized} {Ions} with {Nearly} {Resonant} {Charge}-{Exchange} {Collisions} in {Plasma}}
+      \field{urlday}{24}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{980}
+      \field{year}{2008}
+      \field{urldateera}{ce}
+      \field{pages}{209\bibrangedash 220}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1063/1.2888089
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/Z2CMFWWS/Belov 等 - 2008 - Production of Polarized Ions with Nearly Resonant Charge-Exchange Collisions in Plasma.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/aip/acp/article/980/1/209-220/639839
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/aip/acp/article/980/1/209-220/639839
+      \endverb
+    \endentry
+    \entry{belov_pulsed_1987}{article}{}
+      \name{author}{6}{}{%
+        {{hash=bb8d5df7235402537399c10f2a0129be}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A.S.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=fd917bac431e550cce233531e2e38423}{%
+           family={Esin},
+           familyi={E\bibinitperiod},
+           given={S.K.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e7d879c558d643b02bc5db29a41e75fb}{%
+           family={Kubalov},
+           familyi={K\bibinitperiod},
+           given={S.A.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=836a6e5242babbfb58c5a5164b190779}{%
+           family={Kuzik},
+           familyi={K\bibinitperiod},
+           given={V.E.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=9f589f61e37ed32cc80e942a40099016}{%
+           family={Stepanov},
+           familyi={S\bibinitperiod},
+           given={A.A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=0812e236468b36a321c10361717bc0b1}{%
+           family={Yakushev},
+           familyi={Y\bibinitperiod},
+           given={V.P.},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{fullhash}{9c81150866166a45fd07dc5f88b8fbc8}
+      \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorfullhash}{9c81150866166a45fd07dc5f88b8fbc8}
+      \field{extraname}{3}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{01689002}
+      \field{journaltitle}{Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment}
+      \field{month}{4}
+      \field{number}{3}
+      \field{title}{Pulsed high-intensity source of polarized protons}
+      \field{urlday}{24}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{255}
+      \field{year}{1987}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{442\bibrangedash 459}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1016/0168-9002(87)91211-3
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/XUPBIWCV/Belov 等 - 1987 - Pulsed high-intensity source of polarized protons.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/0168900287912113
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/0168900287912113
+      \endverb
+    \endentry
+    \entry{belov_study_1985}{article}{}
+      \name{author}{4}{}{%
+        {{hash=bb8d5df7235402537399c10f2a0129be}{%
+           family={Belov},
+           familyi={B\bibinitperiod},
+           given={A.S.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=e7d879c558d643b02bc5db29a41e75fb}{%
+           family={Kubalov},
+           familyi={K\bibinitperiod},
+           given={S.A.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=836a6e5242babbfb58c5a5164b190779}{%
+           family={Kuzik},
+           familyi={K\bibinitperiod},
+           given={V.E.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=0812e236468b36a321c10361717bc0b1}{%
+           family={Yakushev},
+           familyi={Y\bibinitperiod},
+           given={V.P.},
+           giveni={V\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{fullhash}{c4c563547b1b02c0f3998c644ee59e34}
+      \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
+      \strng{authorfullhash}{c4c563547b1b02c0f3998c644ee59e34}
+      \field{extraname}{4}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{01689002}
+      \field{journaltitle}{Nuclear Instruments and Methods in Physics Research Section A: Accelerators, Spectrometers, Detectors and Associated Equipment}
+      \field{month}{9}
+      \field{number}{3}
+      \field{title}{Study of the velocity distribution in an intense pulsed hydrogen beam}
+      \field{urlday}{27}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{239}
+      \field{year}{1985}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{443\bibrangedash 454}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/0168-9002(85)90021-X
+      \endverb
+      \verb{file}
+      \verb Belov 等 - 1985 - Study of the velocity distribution in an intense pulsed hydrogen beam.pdf:/home/liushijun/Zotero/storage/CBIAJQE5/Belov 等 - 1985 - Study of the velocity distribution in an intense pulsed hydrogen beam.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/016890028590021X
+      \endverb
+      \verb{url}
+      \verb https://linkinghub.elsevier.com/retrieve/pii/016890028590021X
+      \endverb
+    \endentry
+    \entry{brown_physics_2004}{book}{}
+      \name{editor}{1}{}{%
+        {{hash=0328187f0c2ea7c4720ef157ab6dfae2}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Ian\bibnamedelima G.},
+           giveni={I\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{location}{1}{%
+        {Weinheim}%
+      }
+      \list{publisher}{1}{%
+        {Wiley-VCH}%
+      }
+      \strng{namehash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{fullhash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{bibnamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{editorbibnamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{editornamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{editorfullhash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{edition}{2nd, rev. and extended ed}
+      \field{isbn}{978-3-527-40410-0}
+      \field{title}{The physics and technology of ion sources}
+      \field{year}{2004}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/F83KUJ6Y/Brown - 2004 - The physics and technology of ion sources.pdf:application/pdf
+      \endverb
+      \keyw{Ion sources}
+    \endentry
+    \entry{clausnitzer_erzeugung_1956}{article}{}
+      \name{author}{3}{}{%
+        {{hash=788dfbbe127a5a1b500a5e48e264c7e2}{%
+           family={Clausnitzer},
+           familyi={C\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=c31135088a905f2d6c66dafad51ce540}{%
+           family={Fleischmann},
+           familyi={F\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=1b23bc4b45948b3487c60481901b58ef}{%
+           family={Schopper},
+           familyi={S\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \strng{namehash}{f7f345e546931218d659fed8c8bab580}
+      \strng{fullhash}{f7f345e546931218d659fed8c8bab580}
+      \strng{bibnamehash}{f7f345e546931218d659fed8c8bab580}
+      \strng{authorbibnamehash}{f7f345e546931218d659fed8c8bab580}
+      \strng{authornamehash}{f7f345e546931218d659fed8c8bab580}
+      \strng{authorfullhash}{f7f345e546931218d659fed8c8bab580}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{1434-6001, 1434-601X}
+      \field{journaltitle}{Zeitschrift f�r Physik}
+      \field{month}{8}
+      \field{number}{4}
+      \field{title}{Erzeugung eines wasserstoffatomstrahles mit gleichgerichteten kernspins}
+      \field{urlday}{30}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{144}
+      \field{year}{1956}
+      \field{urldateera}{ce}
+      \field{pages}{336\bibrangedash 342}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1007/BF01340806
+      \endverb
+      \verb{file}
+      \verb Clausnitzer 等 - 1956 - Erzeugung eines wasserstoffatomstrahles mit gleichgerichteten kernspins.pdf:/home/liushijun/Zotero/storage/LTHJBIPV/Clausnitzer 等 - 1956 - Erzeugung eines wasserstoffatomstrahles mit gleichgerichteten kernspins.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://link.springer.com/10.1007/BF01340806
+      \endverb
+      \verb{url}
+      \verb http://link.springer.com/10.1007/BF01340806
+      \endverb
+    \endentry
+    \entry{deichuli_long-pulse_2008}{article}{}
+      \name{author}{3}{}{%
+        {{hash=e6ff332e52b4f51bf8ab21b68ca67511}{%
+           family={Deichuli},
+           familyi={D\bibinitperiod},
+           given={P.\bibnamedelimi P.},
+           giveni={P\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=c3eddce004a21ac697b4da9b49d8930a}{%
+           family={Ivanov},
+           familyi={I\bibinitperiod},
+           given={A.\bibnamedelimi A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=600819c4eb26d783a7c6d694eaa8a827}{%
+           family={Stupishin},
+           familyi={S\bibinitperiod},
+           given={N.\bibnamedelimi V.},
+           giveni={N\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{fullhash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{bibnamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{authorbibnamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{authornamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{authorfullhash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Long-pulse cold cathode arc-discharge plasma generators have been successfully used as high-quality hydrogen ion sources for plasma diagnostic neutral beams. One of the main advantages of this type of plasma source is a high proton fraction (80\%–90\%). However, the lifetime of the plasma source is limited due to intensive electrode’s erosion, especially at the cathode region. An optimized design of the cathode and the nearest electrodes is found which reduces the erosion and allows us to increase the pulse length. The plasma source produces the extracted ion current up to 3A at a low angular divergence, and at the pulse duration up to 2s.}
+      \field{issn}{0034-6748, 1089-7623}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Long-pulse arc-discharge plasma source with cold cathode for diagnostic neutral beam injector}
+      \field{urlday}{24}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{79}
+      \field{year}{2008}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{02C106}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1063/1.2821511
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/88REC479/Deichuli 等 - 2008 - Long-pulse arc-discharge plasma source with cold cathode for diagnostic neutral beam injector.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/rsi/article/79/2/02C106/1068127/Long-pulse-arc-discharge-plasma-source-with-cold
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/rsi/article/79/2/02C106/1068127/Long-pulse-arc-discharge-plasma-source-with-cold
+      \endverb
+    \endentry
+    \entry{noauthor_foundations_nodate}{misc}{}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labeltitlesource}{title}
+      \field{title}{Foundations of plasmas as ion sources - {IOPscience}}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2024}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{file}
+      \verb Foundations of plasmas as ion sources - IOPscience:/home/liushijun/Zotero/storage/3CT66WDH/aca560.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://libyw.ucas.ac.cn/https/63Q2eQ7j5AmQn8aE3XKog42Rxu26XLJypnAl1s1HPN/article/10.1088/1361-6595/aca560
+      \endverb
+      \verb{url}
+      \verb https://libyw.ucas.ac.cn/https/63Q2eQ7j5AmQn8aE3XKog42Rxu26XLJypnAl1s1HPN/article/10.1088/1361-6595/aca560
+      \endverb
+    \endentry
+    \entry{haeberli_sources_1967}{article}{}
+      \name{author}{1}{}{%
+        {{hash=c4edf1e8674fcb291c73c695a17be436}{%
+           family={Haeberli},
+           familyi={H\bibinitperiod},
+           given={W},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{fullhash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{bibnamehash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{authorbibnamehash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{authornamehash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{authorfullhash}{c4edf1e8674fcb291c73c695a17be436}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0066-4243}
+      \field{journaltitle}{Annual Review of Nuclear Science}
+      \field{month}{12}
+      \field{number}{1}
+      \field{title}{Sources of {Polarized} {Ions}}
+      \field{urlday}{18}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{17}
+      \field{year}{1967}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{373\bibrangedash 426}
+      \range{pages}{54}
+      \verb{doi}
+      \verb 10.1146/annurev.ns.17.120167.002105
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/5VKGY2G5/Haeberli - 1967 - Sources of Polarized Ions.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.annualreviews.org/doi/10.1146/annurev.ns.17.120167.002105
+      \endverb
+      \verb{url}
+      \verb https://www.annualreviews.org/doi/10.1146/annurev.ns.17.120167.002105
+      \endverb
+    \endentry
+    \entry{jorns_foundations_2023}{article}{}
+      \name{author}{2}{}{%
+        {{hash=8182e4b294afa580978699d4d9f3e055}{%
+           family={Jorns},
+           familyi={J\bibinitperiod},
+           given={Benjamin},
+           giveni={B\bibinitperiod}}}%
+        {{hash=b1d68825438cccc382894f229c1bd055}{%
+           family={Lafleur},
+           familyi={L\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{fullhash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{bibnamehash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{authorbibnamehash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{authornamehash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{authorfullhash}{2c1d3597ef79be572d85b947a73b5710}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{An overview of low temperature, partially magnetized ion sources is presented. This class of devices is broadly characterized by plasma densities below 1019 m−3, electron temperatures below 100 eV, and magnetic field strength tailored such that electrons are magnetized whereas ions are not. The overarching approach is pedagogical, targeting an audience that does not necessarily have an expertise in low temperature devices. A tutorial is presented on the basic physics of operation of common ion sources including an overview of standard methods for plasma generation and acceleration. Typical diagnostics and common uses of these plasma sources are also reviewed. Special attention is given to applications in plasma propulsion and materials processing. This class of ion sources is then discussed in the context of the current state of the field, key technical and scientific challenges, and future prospects.}
+      \field{issn}{0963-0252, 1361-6595}
+      \field{journaltitle}{Plasma Sources Science and Technology}
+      \field{month}{1}
+      \field{number}{1}
+      \field{title}{Foundations of plasmas as ion sources}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2024}
+      \field{volume}{32}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{014001}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1088/1361-6595/aca560
+      \endverb
+      \verb{file}
+      \verb Jorns 和 Lafleur - 2023 - Foundations of plasmas as ion sources.pdf:/home/liushijun/Zotero/storage/FHDYVGHN/Jorns 和 Lafleur - 2023 - Foundations of plasmas as ion sources.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://iopscience.iop.org/article/10.1088/1361-6595/aca560
+      \endverb
+      \verb{url}
+      \verb https://iopscience.iop.org/article/10.1088/1361-6595/aca560
+      \endverb
+    \endentry
+    \entry{kannis_theoretical_nodate}{article}{}
+      \name{author}{1}{}{%
+        {{hash=0b019993bd1b72951fc5ea70a3b36967}{%
+           family={Kannis},
+           familyi={K\bibinitperiod},
+           given={Chrysovalantis},
+           giveni={C\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {de}%
+      }
+      \strng{namehash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{fullhash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{bibnamehash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{authorbibnamehash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{authornamehash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{authorfullhash}{0b019993bd1b72951fc5ea70a3b36967}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In 1967, P. G. Sona proposed a method to increase nuclear polarization in polarized hydrogen and deuterium ion sources. The technique uses a static magnetic field produced by two opposing solenoid coils. Applying a semi-classical approach, he designed the magnetic field distribution of the device. It consists of a longitudinal (parallel to the beam axis) and a transverse component with axial symmetry. One of the requirements for an efficient performance is a non-adiabatic passage through the low field region. This leads to the zero-crossing requirements, which render Sona transitions inapplicable to thermal sources.}
+      \field{title}{Theoretical and experimental investigation of {Sona} transitions}
+      \true{nocite}
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/H9KQHMEG/Kannis - Theoretical and experimental investigation of Sona transitions.pdf:application/pdf
+      \endverb
+      \keyw{⛔ No DOI found}
+    \endentry
+    \entry{kitagawa_review_2010}{article}{}
+      \name{author}{5}{}{%
+        {{hash=015fc823c9a40734498f1c0b1e0279f9}{%
+           family={Kitagawa},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=fa92688ea15fac3731b646967b3d3c05}{%
+           family={Fujita},
+           familyi={F\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=2d23e793429bcf1b0a09854103c2fbcf}{%
+           family={Muramatsu},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=7c1e9e132e6717e6ba4966211ea91d56}{%
+           family={Biri},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=802dd2e92e50c7d03f154a3f62bc5bec}{%
+           family={Drentje},
+           familyi={D\bibinitperiod},
+           given={A.\bibnamedelimi G.},
+           giveni={A\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{2eef6c6ef8668e59a94a2da77cc5db19}
+      \strng{fullhash}{9135dae8cae77934e57f6883be37fc6c}
+      \strng{bibnamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
+      \strng{authorbibnamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
+      \strng{authornamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
+      \strng{authorfullhash}{9135dae8cae77934e57f6883be37fc6c}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Heavy ion radiotherapy awakens worldwide interest recently. The clinical results obtained by the Heavy Ion Medical Accelerator in Chiba at the National Institut}
+      \field{issn}{0034-6748}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{2}
+      \field{note}{Publisher: AIP Publishing}
+      \field{number}{2}
+      \field{title}{Review on heavy ion radiotherapy facilities and related ion sources (invited)}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2024}
+      \field{volume}{81}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1063/1.3268510
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/liushijun/Zotero/storage/2KD3JGLV/Kitagawa 等 - 2010 - Review on heavy ion radiotherapy facilities and re.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://libyw.ucas.ac.cn/aip/rsi/article/81/2/02B909/1071931/Review-on-heavy-ion-radiotherapy-facilities-and
+      \endverb
+      \verb{url}
+      \verb https://libyw.ucas.ac.cn/aip/rsi/article/81/2/02B909/1071931/Review-on-heavy-ion-radiotherapy-facilities-and
+      \endverb
+    \endentry
+    \entry{levy_polarized_1998}{article}{}
+      \name{author}{2}{}{%
+        {{hash=ac2e8ebaa7a74a408224b6ac9adceda0}{%
+           family={Levy},
+           familyi={L\bibinitperiod},
+           given={C.\bibnamedelimi D.\bibnamedelimi P.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=2ca5602bf41c4dfd8499c76e8cbcb61a}{%
+           family={Zelenski},
+           familyi={Z\bibinitperiod},
+           given={A.\bibnamedelimi N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{9740fc75809a8ff3a579587261533028}
+      \strng{fullhash}{9740fc75809a8ff3a579587261533028}
+      \strng{bibnamehash}{9740fc75809a8ff3a579587261533028}
+      \strng{authorbibnamehash}{9740fc75809a8ff3a579587261533028}
+      \strng{authornamehash}{9740fc75809a8ff3a579587261533028}
+      \strng{authorfullhash}{9740fc75809a8ff3a579587261533028}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Motivated by experimental requirements at high energy accelerators, very large increases in polarized H− ion source current have been achieved recently. Polarized H− current of 1 mA dc from the optically pumped source (OPPIS) and 1 mA pulsed H− current from the atomic beam source (ABS) have been demonstrated. High current development of both the ABS and OPPIS is continuing. Pulsed current of more than 10 mA has been proven to be feasible from the OPPIS. An OPPIS is also used in the high precision parity violation experiment at TRIUMF, in which helicity-correlated changes to beam properties must be extremely small.}
+      \field{issn}{0034-6748, 1089-7623}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Polarized ion sources for high-energy accelerators (invited)}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{69}
+      \field{year}{1998}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{732\bibrangedash 736}
+      \range{pages}{5}
+      \verb{doi}
+      \verb 10.1063/1.1148609
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/9GAA8GIF/Levy和Zelenski - 1998 - Polarized ion sources for high-energy accelerators (invited).pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/rsi/article/69/2/732/1072567/Polarized-ion-sources-for-high-energy-accelerators
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/rsi/article/69/2/732/1072567/Polarized-ion-sources-for-high-energy-accelerators
+      \endverb
+    \endentry
+    \entry{luo_simulation_2024}{article}{}
+      \name{author}{7}{}{%
+        {{hash=b6842dac6da9befa586b27d0ea8d623c}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Chuwen},
+           giveni={C\bibinitperiod}}}%
+        {{hash=5e9e5a70872b66f8fdfbab8e1175282b}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Penghui},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e90b5470a1197d30119d7ec24e42f6fe}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Weiwei},
+           giveni={W\bibinitperiod}}}%
+        {{hash=9c646bcc3ad6cdb93043a792e87b0f17}{%
+           family={Hu},
+           familyi={H\bibinitperiod},
+           given={Nan},
+           giveni={N\bibinitperiod}}}%
+        {{hash=4f9ea1c852abb4326bf784f805102198}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Gangwen},
+           giveni={G\bibinitperiod}}}%
+        {{hash=f1b87e5b2158360f3b20cfbc91181c9d}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Weimin},
+           giveni={W\bibinitperiod}}}%
+        {{hash=90363e7455b37d0f07cd7e927b294868}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Lin},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{d5a714f6d532803c29b19fe33939ee49}
+      \strng{fullhash}{74810315f1bbe6bee967494f243108ce}
+      \strng{bibnamehash}{d5a714f6d532803c29b19fe33939ee49}
+      \strng{authorbibnamehash}{d5a714f6d532803c29b19fe33939ee49}
+      \strng{authornamehash}{d5a714f6d532803c29b19fe33939ee49}
+      \strng{authorfullhash}{74810315f1bbe6bee967494f243108ce}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Background The Hefei Advanced Light Facility (HALF) will be a VUV and soft X-ray diffraction-limited storage ring (DLSR), and its high density of electron bunches makes the intra-beam scattering (IBS) effect very serious. Methods An IBS module used in the IMPACT code is developed, where the scattering process of IBS is described by the Piwinski model in Monte Carlo sampling. In the IMPACT code with IBS module, the macroparticle beam in storage ring is numerically tracked, including motion under external electromagnetic field and the IBS scattering process. And the longterm tracking results of macroparticle beam are statistically analyzed.}
+      \field{issn}{2509-9930, 2509-9949}
+      \field{journaltitle}{Radiation Detection Technology and Methods}
+      \field{month}{9}
+      \field{number}{3}
+      \field{title}{Simulation study of intra-beam scattering effect in the {HALF} storage ring with piwinski model}
+      \field{urlday}{26}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{8}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{1496\bibrangedash 1504}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1007/s41605-024-00472-x
+      \endverb
+      \verb{file}
+      \verb Luo 等 - 2024 - Simulation study of intra-beam scattering effect in the HALF storage ring with piwinski model.pdf:/home/liushijun/Zotero/storage/7YY2DT92/Luo 等 - 2024 - Simulation study of intra-beam scattering effect in the HALF storage ring with piwinski model.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/s41605-024-00472-x
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/s41605-024-00472-x
+      \endverb
+    \endentry
+    \entry{meot_polarized_2023}{book}{}
+      \name{editor}{4}{}{%
+        {{hash=9f731d9bebf5ca4e994275333e30f9fb}{%
+           family={Méot},
+           familyi={M\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod}}}%
+        {{hash=af39fc814aa5dc4736b8a2a2dd940a68}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Haixin},
+           giveni={H\bibinitperiod}}}%
+        {{hash=ca8e6ee69bb35707fc302281541f3e8f}{%
+           family={Ptitsyn},
+           familyi={P\bibinitperiod},
+           given={Vadim},
+           giveni={V\bibinitperiod}}}%
+        {{hash=eae7cb5c040ec4f3d58148b9a3ca746b}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Fanglei},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{82409fd85177dac49e8948df113fe12d}
+      \strng{fullhash}{6c71b38d16c92e3fb546dd5d9fe5c490}
+      \strng{bibnamehash}{82409fd85177dac49e8948df113fe12d}
+      \strng{editorbibnamehash}{82409fd85177dac49e8948df113fe12d}
+      \strng{editornamehash}{82409fd85177dac49e8948df113fe12d}
+      \strng{editorfullhash}{6c71b38d16c92e3fb546dd5d9fe5c490}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{shorttitle}
+      \field{isbn}{978-3-031-16714-0 978-3-031-16715-7}
+      \field{series}{Particle {Acceleration} and {Detection}}
+      \field{shorttitle}{Polarized {Beam} {Dynamics} and {Instrumentation} in {Particle} {Accelerators}}
+      \field{title}{Polarized {Beam} {Dynamics} and {Instrumentation} in {Particle} {Accelerators}: {USPAS} {Summer} 2021 {Spin} {Class} {Lectures}}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{year}{2023}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1007/978-3-031-16715-7
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/IKGU6LBN/Méot 等 - 2023 - Polarized Beam Dynamics and Instrumentation in Particle Accelerators USPAS Summer 2021 Spin Class L.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-3-031-16715-7
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-3-031-16715-7
+      \endverb
+    \endentry
+    \entry{paetz_gen_schieck_nuclear_2012}{book}{}
+      \name{author}{1}{}{%
+        {{hash=1bcb6c0156ac6e4770ca2f49ee499706}{%
+           family={Paetz\bibnamedelimb Gen.\bibnamedelimi Schieck},
+           familyi={P\bibinitperiod\bibinitdelim G\bibinitperiod\bibinitdelim S\bibinitperiod},
+           given={Hans},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{location}{1}{%
+        {Berlin, Heidelberg}%
+      }
+      \list{publisher}{1}{%
+        {Springer Berlin Heidelberg}%
+      }
+      \strng{namehash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{fullhash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{bibnamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{authorbibnamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{authornamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{authorfullhash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-642-24225-0 978-3-642-24226-7}
+      \field{series}{Lecture {Notes} in {Physics}}
+      \field{title}{Nuclear {Physics} with {Polarized} {Particles}}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{842}
+      \field{year}{2012}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1007/978-3-642-24226-7
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/3RAHQCTT/Paetz Gen. Schieck - 2012 - Nuclear Physics with Polarized Particles.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/10.1007/978-3-642-24226-7
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/10.1007/978-3-642-24226-7
+      \endverb
+    \endentry
+    \entry{pardo_review_2019}{article}{}
+      \name{author}{1}{}{%
+        {{hash=31c9ededfbd4bf0f6e08b90cb6c2dddc}{%
+           family={Pardo},
+           familyi={P\bibinitperiod},
+           given={Richard},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{fullhash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{bibnamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{authorbibnamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{authornamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{authorfullhash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The Electron Cyclotron Resonance Ion Source (ECRIS) has transformed the nuclear physics research field over the last 47 years. Today, the performance of ion sou}
+      \field{issn}{0034-6748}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{12}
+      \field{note}{Publisher: AIP Publishing}
+      \field{number}{12}
+      \field{title}{Review of high intensity ion source development and operation}
+      \field{urlday}{26}
+      \field{urlmonth}{9}
+      \field{urlyear}{2024}
+      \field{volume}{90}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1063/1.5128507
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/liushijun/Zotero/storage/CV94E8VU/Pardo - 2019 - Review of high intensity ion source development an.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://libyw.ucas.ac.cn/aip/rsi/article/90/12/123312/1059951/Review-of-high-intensity-ion-source-development
+      \endverb
+      \verb{url}
+      \verb https://libyw.ucas.ac.cn/aip/rsi/article/90/12/123312/1059951/Review-of-high-intensity-ion-source-development
+      \endverb
+    \endentry
+    \entry{sun_review_2019}{article}{}
+      \name{author}{8}{}{%
+        {{hash=abe54d71a8749221df19e0ecf976f01c}{%
+           family={Sun},
+           familyi={S\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=24a50f6c0f43ef32a12318618cbe5dd9}{%
+           family={Zhao},
+           familyi={Z\bibinitperiod},
+           given={Hongwen},
+           giveni={H\bibinitperiod}}}%
+        {{hash=fbeecd5519ab8a48dea13fb80944bcfd}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Wang},
+           giveni={W\bibinitperiod}}}%
+        {{hash=2a72cf70d5bb594b891e6bb08487f2a5}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={J.W},
+           giveni={J\bibinitperiod}}}%
+        {{hash=239b7d9d620e7413b88abcde643bb95b}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Yao},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=1e291fd7fdf7ce80ea10a2dd0b014894}{%
+           family={Jia},
+           familyi={J\bibinitperiod},
+           given={Huan},
+           giveni={H\bibinitperiod}}}%
+        {{hash=607c73e146eb3be107d16c614dd6d703}{%
+           family={Lu},
+           familyi={L\bibinitperiod},
+           given={Limbo},
+           giveni={L\bibinitperiod}}}%
+        {{hash=7bb2d83991df51fab82e334ba89d1132}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={Wei},
+           giveni={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{5018d1dca40a299fc0e2198f9dedbd0c}
+      \strng{fullhash}{0f74ff0d25e87e056c166ac479328f2b}
+      \strng{bibnamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
+      \strng{authorbibnamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
+      \strng{authornamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
+      \strng{authorfullhash}{0f74ff0d25e87e056c166ac479328f2b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In recent years, there is very intense worldwide research and development work on electron cyclotron resonance ion source (ECRIS). Remarkable progress represented by the third generation superconducting ECRIS has been made with regards of intense highly charged ion beam production such as {>}600 eμA Ar16+, {>}10 eμA Ar18+, and hundreds of enA He‐like Kr34+. A low energy heavy ion platform named Low Energy heavy ion Accelerator Facility (LEAF) that features a next generation 45 GHz ECRIS, a 300 kV high voltage platform, a 0.5 MeV/u radio‐frequency quadrupole, and several multidisciplinary experimental terminals is under construction at the Institute of Modern Physics (IMP). This paper will report on the recent progress with ECRIS dedicated to highly charged ions and the status of LEAF at IMP that will provide new opportunities for highly charged ion physics in the near future.}
+      \field{journaltitle}{X-Ray Spectrometry}
+      \field{month}{4}
+      \field{title}{Review of highly charged ion production with {ECR} ion source and the future opportunities for {HCI} physics}
+      \field{volume}{49}
+      \field{year}{2019}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1002/xrs.3049
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/home/liushijun/Zotero/storage/KBBALQA6/Sun 等 - 2019 - Review of highly charged ion production with ECR i.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{zelenski_review_2016}{article}{}
+      \name{author}{1}{}{%
+        {{hash=86be4ebff9b6e068cd2a57dacf1f1baa}{%
+           family={Zelenski},
+           familyi={Z\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{fullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{bibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorbibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authornamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorfullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \field{extraname}{1}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Recent progress in polarized ion sources development is reviewed. New techniques for production of polarized H[Formula: see text] ion (proton), D[Formula: see text] (D[Formula: see text]) and 3 He[Formula: see text] ion beams will be discussed. A novel polarization technique was successfully implemented for the upgrade of the RHIC polarized H[Formula: see text] ion source to higher intensity and polarization. In this technique, a proton beam inside the high magnetic field solenoid is produced by ionization of the atomic hydrogen beam (from an external source) in the He-gas ionizer cell. Polarized electron capture from the optically-pumped Rb vapor further produces proton polarization (Optically Pumped Polarized Ion Source technique). The upgraded source reliably delivered beam for the 2013 polarized run in RHIC at [Formula: see text] = 510 GeV. This was a major factor contributing to RHIC polarization increase to over 60 \% for colliding beams. Feasibility studies of a new polarization technique for polarized 3 He[Formula: see text] source based on BNL Electron Beam Ion Source is also discussed.}
+      \field{issn}{2010-1945, 2010-1945}
+      \field{journaltitle}{International Journal of Modern Physics: Conference Series}
+      \field{month}{1}
+      \field{title}{Review of {Polarized} {Ion} {Sources}}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{40}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{1660100}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1142/S2010194516601009
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/Z2HXTQL4/Zelenski - 2016 - Review of Polarized Ion Sources.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.worldscientific.com/doi/abs/10.1142/S2010194516601009
+      \endverb
+      \verb{url}
+      \verb https://www.worldscientific.com/doi/abs/10.1142/S2010194516601009
+      \endverb
+    \endentry
+    \entry{zelenski_review_2010}{article}{}
+      \name{author}{1}{}{%
+        {{hash=86be4ebff9b6e068cd2a57dacf1f1baa}{%
+           family={Zelenski},
+           familyi={Z\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{fullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{bibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorbibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authornamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorfullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \field{extraname}{2}
+      \field{sortinit}{Z}
+      \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Recent progress in polarized ion sources development is reviewed. New techniques for production of polarized H− ion (proton), D− (D+), and H3e++ ion beams are discussed. Feasibility studies of these techniques are in progress at BNL and other laboratories. Polarized deuteron beams will be required for the polarization program at the Dubna Nuclotron and at the deuteron electric dipole moment experiment at BNL. Experiments with polarized H3e++ ion beams are a part of the experimental program at the future electron ion collider.}
+      \field{issn}{0034-6748, 1089-7623}
+      \field{journaltitle}{Review of Scientific Instruments}
+      \field{month}{2}
+      \field{number}{2}
+      \field{title}{Review of polarized ion sources (invited)}
+      \field{urlday}{19}
+      \field{urlmonth}{6}
+      \field{urlyear}{2025}
+      \field{volume}{81}
+      \field{year}{2010}
+      \field{urldateera}{ce}
+      \true{nocite}
+      \field{pages}{02B308}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1063/1.3266140
+      \endverb
+      \verb{file}
+      \verb PDF:/home/liushijun/Zotero/storage/IK4DEDL9/Zelenski - 2010 - Review of polarized ion sources (invited).pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://pubs.aip.org/rsi/article/81/2/02B308/1071854/Review-of-polarized-ion-sources-invited-a
+      \endverb
+      \verb{url}
+      \verb https://pubs.aip.org/rsi/article/81/2/02B308/1071854/Review-of-polarized-ion-sources-invited-a
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
