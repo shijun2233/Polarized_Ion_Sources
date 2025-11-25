@@ -1,5 +1,5 @@
 % $ biblatex auxiliary file $
-% $ biblatex bbl format version 3.2 $
+% $ biblatex bbl format version 3.3 $
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
@@ -18,8 +18,8 @@
 
 
 \refsection{0}
-  \datalist[entry]{nty/global//global/global}
-    \entry{beijers_adiabatic_2005}{article}{}
+  \datalist[entry]{nty/global//global/global/global}
+    \entry{beijers_adiabatic_2005}{article}{}{}
       \name{author}{1}{}{%
         {{hash=a5277523d32e8629e35fc34ebefa85c3}{%
            family={Beijers},
@@ -32,10 +32,12 @@
       }
       \strng{namehash}{a5277523d32e8629e35fc34ebefa85c3}
       \strng{fullhash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{fullhashraw}{a5277523d32e8629e35fc34ebefa85c3}
       \strng{bibnamehash}{a5277523d32e8629e35fc34ebefa85c3}
       \strng{authorbibnamehash}{a5277523d32e8629e35fc34ebefa85c3}
       \strng{authornamehash}{a5277523d32e8629e35fc34ebefa85c3}
       \strng{authorfullhash}{a5277523d32e8629e35fc34ebefa85c3}
+      \strng{authorfullhashraw}{a5277523d32e8629e35fc34ebefa85c3}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{author}
@@ -68,7 +70,7 @@
       \verb https://linkinghub.elsevier.com/retrieve/pii/S0168900204019771
       \endverb
     \endentry
-    \entry{belchenko_ion_1990}{article}{}
+    \entry{belchenko_ion_1990}{article}{}{}
       \name{author}{8}{}{%
         {{hash=b302f166998b68cfc18ebb63b6fc3519}{%
            family={Belchenko},
@@ -116,10 +118,12 @@
       }
       \strng{namehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
       \strng{fullhash}{de8c58891ab9ea986d21cdf2de7ab475}
+      \strng{fullhashraw}{de8c58891ab9ea986d21cdf2de7ab475}
       \strng{bibnamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
       \strng{authorbibnamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
       \strng{authornamehash}{74d1e31b9b90fd8cf0cc663efddf6b8f}
       \strng{authorfullhash}{de8c58891ab9ea986d21cdf2de7ab475}
+      \strng{authorfullhashraw}{de8c58891ab9ea986d21cdf2de7ab475}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{author}
@@ -152,7 +156,7 @@
       \verb https://pubs.aip.org/rsi/article/61/1/378/1071514/Ion-sources-at-the-Novosibirsk-Institute-of
       \endverb
     \endentry
-    \entry{belov_polarized_nodate}{article}{}
+    \entry{belov_polarized_nodate}{article}{}{}
       \name{author}{1}{}{%
         {{hash=bb8d5df7235402537399c10f2a0129be}{%
            family={Belov},
@@ -165,10 +169,12 @@
       }
       \strng{namehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{fullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{fullhashraw}{bb8d5df7235402537399c10f2a0129be}
       \strng{bibnamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authorbibnamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authornamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authorfullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorfullhashraw}{bb8d5df7235402537399c10f2a0129be}
       \field{extraname}{1}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -181,7 +187,7 @@
       \endverb
       \keyw{⛔ No DOI found}
     \endentry
-    \entry{belov_present_2009}{inproceedings}{}
+    \entry{belov_present_2009}{inproceedings}{}{}
       \name{author}{8}{}{%
         {{hash=beeb9c8b9936787a69666e20af374979}{%
            family={Belov},
@@ -235,10 +241,12 @@
       }
       \strng{namehash}{c0c455034e46316c2894708cbe0c64ee}
       \strng{fullhash}{7e215fed1b802841cc0c29a20cca0126}
+      \strng{fullhashraw}{7e215fed1b802841cc0c29a20cca0126}
       \strng{bibnamehash}{c0c455034e46316c2894708cbe0c64ee}
       \strng{authorbibnamehash}{c0c455034e46316c2894708cbe0c64ee}
       \strng{authornamehash}{c0c455034e46316c2894708cbe0c64ee}
       \strng{authorfullhash}{7e215fed1b802841cc0c29a20cca0126}
+      \strng{authorfullhashraw}{7e215fed1b802841cc0c29a20cca0126}
       \field{extraname}{1}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -268,7 +276,7 @@
       \verb https://pubs.aip.org/aip/acp/article/1149/1/108-117/810579
       \endverb
     \endentry
-    \entry{belov_polarized_2013}{article}{}
+    \entry{belov_polarized_2013}{article}{}{}
       \name{author}{1}{}{%
         {{hash=bb8d5df7235402537399c10f2a0129be}{%
            family={Belov},
@@ -281,10 +289,12 @@
       }
       \strng{namehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{fullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{fullhashraw}{bb8d5df7235402537399c10f2a0129be}
       \strng{bibnamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authorbibnamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authornamehash}{bb8d5df7235402537399c10f2a0129be}
       \strng{authorfullhash}{bb8d5df7235402537399c10f2a0129be}
+      \strng{authorfullhashraw}{bb8d5df7235402537399c10f2a0129be}
       \field{extraname}{2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -319,7 +329,7 @@
       \verb http://link.springer.com/10.1134/S1063779613060038
       \endverb
     \endentry
-    \entry{belov_production_2008}{inproceedings}{}
+    \entry{belov_production_2008}{inproceedings}{}{}
       \name{author}{4}{}{%
         {{hash=bb8d5df7235402537399c10f2a0129be}{%
            family={Belov},
@@ -350,10 +360,12 @@
       }
       \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{fullhash}{1fc0e2a6023804e6396e81d593b9938f}
+      \strng{fullhashraw}{1fc0e2a6023804e6396e81d593b9938f}
       \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorfullhash}{1fc0e2a6023804e6396e81d593b9938f}
+      \strng{authorfullhashraw}{1fc0e2a6023804e6396e81d593b9938f}
       \field{extraname}{2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -384,7 +396,7 @@
       \verb https://pubs.aip.org/aip/acp/article/980/1/209-220/639839
       \endverb
     \endentry
-    \entry{belov_pulsed_1987}{article}{}
+    \entry{belov_pulsed_1987}{article}{}{}
       \name{author}{6}{}{%
         {{hash=bb8d5df7235402537399c10f2a0129be}{%
            family={Belov},
@@ -422,10 +434,12 @@
       }
       \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{fullhash}{9c81150866166a45fd07dc5f88b8fbc8}
+      \strng{fullhashraw}{9c81150866166a45fd07dc5f88b8fbc8}
       \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorfullhash}{9c81150866166a45fd07dc5f88b8fbc8}
+      \strng{authorfullhashraw}{9c81150866166a45fd07dc5f88b8fbc8}
       \field{extraname}{3}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -458,7 +472,7 @@
       \verb https://linkinghub.elsevier.com/retrieve/pii/0168900287912113
       \endverb
     \endentry
-    \entry{belov_study_1985}{article}{}
+    \entry{belov_study_1985}{article}{}{}
       \name{author}{4}{}{%
         {{hash=bb8d5df7235402537399c10f2a0129be}{%
            family={Belov},
@@ -486,10 +500,12 @@
       }
       \strng{namehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{fullhash}{c4c563547b1b02c0f3998c644ee59e34}
+      \strng{fullhashraw}{c4c563547b1b02c0f3998c644ee59e34}
       \strng{bibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorbibnamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authornamehash}{afc23cb905359a22c170ca242a530b0f}
       \strng{authorfullhash}{c4c563547b1b02c0f3998c644ee59e34}
+      \strng{authorfullhashraw}{c4c563547b1b02c0f3998c644ee59e34}
       \field{extraname}{4}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -522,7 +538,7 @@
       \verb https://linkinghub.elsevier.com/retrieve/pii/016890028590021X
       \endverb
     \endentry
-    \entry{brown_physics_2004}{book}{}
+    \entry{brown_physics_2004}{book}{}{}
       \name{editor}{1}{}{%
         {{hash=0328187f0c2ea7c4720ef157ab6dfae2}{%
            family={Brown},
@@ -541,10 +557,12 @@
       }
       \strng{namehash}{0328187f0c2ea7c4720ef157ab6dfae2}
       \strng{fullhash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{fullhashraw}{0328187f0c2ea7c4720ef157ab6dfae2}
       \strng{bibnamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
       \strng{editorbibnamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
       \strng{editornamehash}{0328187f0c2ea7c4720ef157ab6dfae2}
       \strng{editorfullhash}{0328187f0c2ea7c4720ef157ab6dfae2}
+      \strng{editorfullhashraw}{0328187f0c2ea7c4720ef157ab6dfae2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
       \field{labelnamesource}{editor}
@@ -559,7 +577,7 @@
       \endverb
       \keyw{Ion sources}
     \endentry
-    \entry{clausnitzer_erzeugung_1956}{article}{}
+    \entry{clausnitzer_erzeugung_1956}{article}{}{}
       \name{author}{3}{}{%
         {{hash=788dfbbe127a5a1b500a5e48e264c7e2}{%
            family={Clausnitzer},
@@ -582,10 +600,12 @@
       }
       \strng{namehash}{f7f345e546931218d659fed8c8bab580}
       \strng{fullhash}{f7f345e546931218d659fed8c8bab580}
+      \strng{fullhashraw}{f7f345e546931218d659fed8c8bab580}
       \strng{bibnamehash}{f7f345e546931218d659fed8c8bab580}
       \strng{authorbibnamehash}{f7f345e546931218d659fed8c8bab580}
       \strng{authornamehash}{f7f345e546931218d659fed8c8bab580}
       \strng{authorfullhash}{f7f345e546931218d659fed8c8bab580}
+      \strng{authorfullhashraw}{f7f345e546931218d659fed8c8bab580}
       \field{sortinit}{C}
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{labelnamesource}{author}
@@ -616,7 +636,7 @@
       \verb http://link.springer.com/10.1007/BF01340806
       \endverb
     \endentry
-    \entry{deichuli_long-pulse_2008}{article}{}
+    \entry{deichuli_long-pulse_2008}{article}{}{}
       \name{author}{3}{}{%
         {{hash=e6ff332e52b4f51bf8ab21b68ca67511}{%
            family={Deichuli},
@@ -639,10 +659,12 @@
       }
       \strng{namehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \strng{fullhash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{fullhashraw}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \strng{bibnamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \strng{authorbibnamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \strng{authornamehash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \strng{authorfullhash}{977b8b87a01442cfa7b19d6fa3f4bb5d}
+      \strng{authorfullhashraw}{977b8b87a01442cfa7b19d6fa3f4bb5d}
       \field{sortinit}{D}
       \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
       \field{labelnamesource}{author}
@@ -675,7 +697,7 @@
       \verb https://pubs.aip.org/rsi/article/79/2/02C106/1068127/Long-pulse-arc-discharge-plasma-source-with-cold
       \endverb
     \endentry
-    \entry{noauthor_foundations_nodate}{misc}{}
+    \entry{noauthor_foundations_nodate}{misc}{}{}
       \field{sortinit}{F}
       \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{labeltitlesource}{title}
@@ -695,7 +717,7 @@
       \verb https://libyw.ucas.ac.cn/https/63Q2eQ7j5AmQn8aE3XKog42Rxu26XLJypnAl1s1HPN/article/10.1088/1361-6595/aca560
       \endverb
     \endentry
-    \entry{haeberli_sources_1967}{article}{}
+    \entry{haeberli_sources_1967}{article}{}{}
       \name{author}{1}{}{%
         {{hash=c4edf1e8674fcb291c73c695a17be436}{%
            family={Haeberli},
@@ -708,10 +730,12 @@
       }
       \strng{namehash}{c4edf1e8674fcb291c73c695a17be436}
       \strng{fullhash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{fullhashraw}{c4edf1e8674fcb291c73c695a17be436}
       \strng{bibnamehash}{c4edf1e8674fcb291c73c695a17be436}
       \strng{authorbibnamehash}{c4edf1e8674fcb291c73c695a17be436}
       \strng{authornamehash}{c4edf1e8674fcb291c73c695a17be436}
       \strng{authorfullhash}{c4edf1e8674fcb291c73c695a17be436}
+      \strng{authorfullhashraw}{c4edf1e8674fcb291c73c695a17be436}
       \field{sortinit}{H}
       \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
       \field{labelnamesource}{author}
@@ -743,7 +767,7 @@
       \verb https://www.annualreviews.org/doi/10.1146/annurev.ns.17.120167.002105
       \endverb
     \endentry
-    \entry{jorns_foundations_2023}{article}{}
+    \entry{jorns_foundations_2023}{article}{}{}
       \name{author}{2}{}{%
         {{hash=8182e4b294afa580978699d4d9f3e055}{%
            family={Jorns},
@@ -761,10 +785,12 @@
       }
       \strng{namehash}{2c1d3597ef79be572d85b947a73b5710}
       \strng{fullhash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{fullhashraw}{2c1d3597ef79be572d85b947a73b5710}
       \strng{bibnamehash}{2c1d3597ef79be572d85b947a73b5710}
       \strng{authorbibnamehash}{2c1d3597ef79be572d85b947a73b5710}
       \strng{authornamehash}{2c1d3597ef79be572d85b947a73b5710}
       \strng{authorfullhash}{2c1d3597ef79be572d85b947a73b5710}
+      \strng{authorfullhashraw}{2c1d3597ef79be572d85b947a73b5710}
       \field{sortinit}{J}
       \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
       \field{labelnamesource}{author}
@@ -797,7 +823,7 @@
       \verb https://iopscience.iop.org/article/10.1088/1361-6595/aca560
       \endverb
     \endentry
-    \entry{kannis_theoretical_nodate}{article}{}
+    \entry{kannis_theoretical_nodate}{article}{}{}
       \name{author}{1}{}{%
         {{hash=0b019993bd1b72951fc5ea70a3b36967}{%
            family={Kannis},
@@ -810,10 +836,12 @@
       }
       \strng{namehash}{0b019993bd1b72951fc5ea70a3b36967}
       \strng{fullhash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{fullhashraw}{0b019993bd1b72951fc5ea70a3b36967}
       \strng{bibnamehash}{0b019993bd1b72951fc5ea70a3b36967}
       \strng{authorbibnamehash}{0b019993bd1b72951fc5ea70a3b36967}
       \strng{authornamehash}{0b019993bd1b72951fc5ea70a3b36967}
       \strng{authorfullhash}{0b019993bd1b72951fc5ea70a3b36967}
+      \strng{authorfullhashraw}{0b019993bd1b72951fc5ea70a3b36967}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{labelnamesource}{author}
@@ -826,7 +854,7 @@
       \endverb
       \keyw{⛔ No DOI found}
     \endentry
-    \entry{kitagawa_review_2010}{article}{}
+    \entry{kitagawa_review_2010}{article}{}{}
       \name{author}{5}{}{%
         {{hash=015fc823c9a40734498f1c0b1e0279f9}{%
            family={Kitagawa},
@@ -859,10 +887,12 @@
       }
       \strng{namehash}{2eef6c6ef8668e59a94a2da77cc5db19}
       \strng{fullhash}{9135dae8cae77934e57f6883be37fc6c}
+      \strng{fullhashraw}{9135dae8cae77934e57f6883be37fc6c}
       \strng{bibnamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
       \strng{authorbibnamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
       \strng{authornamehash}{2eef6c6ef8668e59a94a2da77cc5db19}
       \strng{authorfullhash}{9135dae8cae77934e57f6883be37fc6c}
+      \strng{authorfullhashraw}{9135dae8cae77934e57f6883be37fc6c}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{labelnamesource}{author}
@@ -894,7 +924,7 @@
       \verb https://libyw.ucas.ac.cn/aip/rsi/article/81/2/02B909/1071931/Review-on-heavy-ion-radiotherapy-facilities-and
       \endverb
     \endentry
-    \entry{levy_polarized_1998}{article}{}
+    \entry{levy_polarized_1998}{article}{}{}
       \name{author}{2}{}{%
         {{hash=ac2e8ebaa7a74a408224b6ac9adceda0}{%
            family={Levy},
@@ -912,10 +942,12 @@
       }
       \strng{namehash}{9740fc75809a8ff3a579587261533028}
       \strng{fullhash}{9740fc75809a8ff3a579587261533028}
+      \strng{fullhashraw}{9740fc75809a8ff3a579587261533028}
       \strng{bibnamehash}{9740fc75809a8ff3a579587261533028}
       \strng{authorbibnamehash}{9740fc75809a8ff3a579587261533028}
       \strng{authornamehash}{9740fc75809a8ff3a579587261533028}
       \strng{authorfullhash}{9740fc75809a8ff3a579587261533028}
+      \strng{authorfullhashraw}{9740fc75809a8ff3a579587261533028}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{labelnamesource}{author}
@@ -948,7 +980,7 @@
       \verb https://pubs.aip.org/rsi/article/69/2/732/1072567/Polarized-ion-sources-for-high-energy-accelerators
       \endverb
     \endentry
-    \entry{luo_simulation_2024}{article}{}
+    \entry{luo_simulation_2024}{article}{}{}
       \name{author}{7}{}{%
         {{hash=b6842dac6da9befa586b27d0ea8d623c}{%
            family={Luo},
@@ -991,10 +1023,12 @@
       }
       \strng{namehash}{d5a714f6d532803c29b19fe33939ee49}
       \strng{fullhash}{74810315f1bbe6bee967494f243108ce}
+      \strng{fullhashraw}{74810315f1bbe6bee967494f243108ce}
       \strng{bibnamehash}{d5a714f6d532803c29b19fe33939ee49}
       \strng{authorbibnamehash}{d5a714f6d532803c29b19fe33939ee49}
       \strng{authornamehash}{d5a714f6d532803c29b19fe33939ee49}
       \strng{authorfullhash}{74810315f1bbe6bee967494f243108ce}
+      \strng{authorfullhashraw}{74810315f1bbe6bee967494f243108ce}
       \field{sortinit}{L}
       \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
       \field{labelnamesource}{author}
@@ -1027,7 +1061,7 @@
       \verb https://link.springer.com/10.1007/s41605-024-00472-x
       \endverb
     \endentry
-    \entry{meot_polarized_2023}{book}{}
+    \entry{meot_polarized_2023}{book}{}{}
       \name{editor}{4}{}{%
         {{hash=9f731d9bebf5ca4e994275333e30f9fb}{%
            family={Méot},
@@ -1061,10 +1095,12 @@
       }
       \strng{namehash}{82409fd85177dac49e8948df113fe12d}
       \strng{fullhash}{6c71b38d16c92e3fb546dd5d9fe5c490}
+      \strng{fullhashraw}{6c71b38d16c92e3fb546dd5d9fe5c490}
       \strng{bibnamehash}{82409fd85177dac49e8948df113fe12d}
       \strng{editorbibnamehash}{82409fd85177dac49e8948df113fe12d}
       \strng{editornamehash}{82409fd85177dac49e8948df113fe12d}
       \strng{editorfullhash}{6c71b38d16c92e3fb546dd5d9fe5c490}
+      \strng{editorfullhashraw}{6c71b38d16c92e3fb546dd5d9fe5c490}
       \field{sortinit}{M}
       \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
       \field{labelnamesource}{editor}
@@ -1092,7 +1128,7 @@
       \verb https://link.springer.com/10.1007/978-3-031-16715-7
       \endverb
     \endentry
-    \entry{paetz_gen_schieck_nuclear_2012}{book}{}
+    \entry{paetz_gen_schieck_nuclear_2012}{book}{}{}
       \name{author}{1}{}{%
         {{hash=1bcb6c0156ac6e4770ca2f49ee499706}{%
            family={Paetz\bibnamedelimb Gen.\bibnamedelimi Schieck},
@@ -1111,10 +1147,12 @@
       }
       \strng{namehash}{1bcb6c0156ac6e4770ca2f49ee499706}
       \strng{fullhash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{fullhashraw}{1bcb6c0156ac6e4770ca2f49ee499706}
       \strng{bibnamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
       \strng{authorbibnamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
       \strng{authornamehash}{1bcb6c0156ac6e4770ca2f49ee499706}
       \strng{authorfullhash}{1bcb6c0156ac6e4770ca2f49ee499706}
+      \strng{authorfullhashraw}{1bcb6c0156ac6e4770ca2f49ee499706}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{labelnamesource}{author}
@@ -1142,7 +1180,7 @@
       \verb https://link.springer.com/10.1007/978-3-642-24226-7
       \endverb
     \endentry
-    \entry{pardo_review_2019}{article}{}
+    \entry{pardo_review_2019}{article}{}{}
       \name{author}{1}{}{%
         {{hash=31c9ededfbd4bf0f6e08b90cb6c2dddc}{%
            family={Pardo},
@@ -1155,10 +1193,12 @@
       }
       \strng{namehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \strng{fullhash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{fullhashraw}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \strng{bibnamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \strng{authorbibnamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \strng{authornamehash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \strng{authorfullhash}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
+      \strng{authorfullhashraw}{31c9ededfbd4bf0f6e08b90cb6c2dddc}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{labelnamesource}{author}
@@ -1190,7 +1230,7 @@
       \verb https://libyw.ucas.ac.cn/aip/rsi/article/90/12/123312/1059951/Review-of-high-intensity-ion-source-development
       \endverb
     \endentry
-    \entry{sun_review_2019}{article}{}
+    \entry{sun_review_2019}{article}{}{}
       \name{author}{8}{}{%
         {{hash=abe54d71a8749221df19e0ecf976f01c}{%
            family={Sun},
@@ -1235,10 +1275,12 @@
       }
       \strng{namehash}{5018d1dca40a299fc0e2198f9dedbd0c}
       \strng{fullhash}{0f74ff0d25e87e056c166ac479328f2b}
+      \strng{fullhashraw}{0f74ff0d25e87e056c166ac479328f2b}
       \strng{bibnamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
       \strng{authorbibnamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
       \strng{authornamehash}{5018d1dca40a299fc0e2198f9dedbd0c}
       \strng{authorfullhash}{0f74ff0d25e87e056c166ac479328f2b}
+      \strng{authorfullhashraw}{0f74ff0d25e87e056c166ac479328f2b}
       \field{sortinit}{S}
       \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
       \field{labelnamesource}{author}
@@ -1257,7 +1299,7 @@
       \verb Full Text PDF:/home/liushijun/Zotero/storage/KBBALQA6/Sun 等 - 2019 - Review of highly charged ion production with ECR i.pdf:application/pdf
       \endverb
     \endentry
-    \entry{zelenski_review_2016}{article}{}
+    \entry{zelenski_review_2016}{article}{}{}
       \name{author}{1}{}{%
         {{hash=86be4ebff9b6e068cd2a57dacf1f1baa}{%
            family={Zelenski},
@@ -1270,10 +1312,12 @@
       }
       \strng{namehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{fullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{fullhashraw}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{bibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authorbibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authornamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authorfullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorfullhashraw}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \field{extraname}{1}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}
@@ -1306,7 +1350,7 @@
       \verb https://www.worldscientific.com/doi/abs/10.1142/S2010194516601009
       \endverb
     \endentry
-    \entry{zelenski_review_2010}{article}{}
+    \entry{zelenski_review_2010}{article}{}{}
       \name{author}{1}{}{%
         {{hash=86be4ebff9b6e068cd2a57dacf1f1baa}{%
            family={Zelenski},
@@ -1319,10 +1363,12 @@
       }
       \strng{namehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{fullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{fullhashraw}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{bibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authorbibnamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authornamehash}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \strng{authorfullhash}{86be4ebff9b6e068cd2a57dacf1f1baa}
+      \strng{authorfullhashraw}{86be4ebff9b6e068cd2a57dacf1f1baa}
       \field{extraname}{2}
       \field{sortinit}{Z}
       \field{sortinithash}{96892c0b0a36bb8557c40c49813d48b3}

@@ -1,6 +1,6 @@
 <!-- Author: Dongsheng Deng -->
 <!-- Email: ddswhu@outlook.com -->
-
+# 本文档使用ElegantNote模板进行编辑
 # ElegantNote
 
 [Homepage](https://elegantlatex.org/) | [Github](https://github.com/ElegantLaTeX/ElegantNote) | [CTAN](https://ctan.org/pkg/elegantnote) | [Download](https://github.com/ElegantLaTeX/ElegantNote/releases) | [Wiki](https://github.com/ElegantLaTeX/ElegantNote/wiki) | [Weibo](https://weibo.com/elegantlatex)

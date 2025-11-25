@@ -1,6 +1,8 @@
 %!TEX program = xelatex
 \documentclass[cn,hazy,blue,10pt,screen，device=normal]{elegantnote}
-\setCJKmainfont[ItalicFont=Noto Sans CJK SC Bold, BoldFont=Noto Serif CJK SC Black]{Noto Serif CJK SC}
+\setCJKmainfont{FandolSong}
+\setCJKsansfont{FandolHei}
+\setCJKmonofont{FandolFang}
 \usepackage{physics}
 \usepackage{amssymb}
 
@@ -14,6 +16,7 @@
 \date{\today}
 
 \usepackage{array}
+\usepackage{multirow}
 
 \begin{document}
 
@@ -356,9 +359,6 @@ import matplotlib.pyplot as plt
 
 
 
-
-
-
 \subsection{Plasma Ionizer}
 20世纪80年代，俄罗斯科学院核研究所（Institute for Nuclear Research of Russian Academy of Sciences (INR RAS).）提出利用等离子体中的电荷交换碰撞产生极化离子的方案，并且基于这种方案建设了可以产生极化质子、负氢离子和负氘离子源（其中，极化质子和负氢离子源由俄罗斯科学院核研究所研制、lUCF与俄罗斯科学院核研究所合作研发了负氢离子源与负氘离子源）。
 其原理是使用近谐振电荷交换碰撞(Nearly Resonant Charge-Exchange Collisions in Plasma):
@@ -368,17 +368,79 @@ import matplotlib.pyplot as plt
 \end{equation}
 
 
+
+
 \subsection{Optical Pumping}
 
 
 
 
-\subsection{极化测量}
 
+
+\section{极化源测量与诊断方式}
+
+\subsection{极化测量方式}
 
 \subsubsection{spin filter}
 
+\subsection{原子束源诊断}
 
+\subsubsection{TOF质量谱仪}
+
+
+\begin{figure}[htbp]
+    \begin{minipage}{0.48\textwidth}
+        \paragraph{TOF电源相关内容}
+        TOF电源结构如图\ref{TOF power supply}所示。其中TEC7M是用来加热灯丝发出电子的，需要电流超过10A；位置4是阴极，工作在在直流模式，处在-250V的电位下，有位置5的调制电极进行调制；位置5是调制电极，调制信号需要满足-300V，当位置5的电压变为0时，允许通过电子束，戒指电子束在位置1电离原子或分子；位置6是收集极与栅网，栅网工作在直流模式下的-50V电位下；电离之后的例子通过电极7和电极8的电位被加速到探测器(位置10)进行探测；电极7是脉冲电源，电源可以达到110V；电极8位于地电位上；位置9是三个栅网，用于信号整形，中央电网的直流电位为-300V；第一和第三栅网处于地电位上；来自电极10的电子被电流放大器收集并放大。
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=0.8\textwidth]{TOF_power_supply.png}
+        \captionof{figure}{TOF电源示意图}
+        \label{fig:TOF power supply} 
+    \end{minipage}
+\end{figure}
+如表\ref{table:TOF power supply}所示：
+\begin{table}[htbp]                                                   
+  \centering
+  \caption{TOF器件功能与对应电源参数}
+  \label{table:TOF power supply}
+  \begin{tabular}{@{}cll@{}}
+    \toprule
+    \textbf{位置} & \textbf{功能描述} & \textbf{关键电参数/工作模式}\\
+    \midrule
+    TEC\,7M & 灯丝加热，发射电子 & 直流，电流 $>10\,\mathrm{A}$\\
+    4 & 阴极 & 直流 $-250\,\mathrm{V}$\\
+    5 & 调制电极 & 直流 $-300\,\mathrm{V}$；升至 $0\,\mathrm{V}$ 时导通电子束\\
+    1 & 电离区 & 电子束在此电离原子/分子\\
+    6 & 收集极 + 栅网 & 栅网直流 $-50\,\mathrm{V}$\\
+    7 & 加速电极（脉冲） & 脉冲电源，最高 $110\,\mathrm{V}$\\
+    8 & 加速电极 & 地电位\\
+    9 & 三栅网信号整形 & 栅网\,1、3 地电位；栅网\,2 直流 $-300\,\mathrm{V}$\\
+    10 & 探测器 & 接收离子，输出电流至放大器\\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\subsubsection{光谱诊断}
 
 
 \newpage
